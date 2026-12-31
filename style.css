@@ -1021,3 +1021,45 @@ footer strong {
   border-radius: 2px;
   box-shadow: 0 18px 45px rgba(20, 53, 48, 0.14);
 }
+
+
+.hero-copy.intro {margin-top: 1em; max-width: 740px}
+.hero h1 {font-size:clamp(2.45rem,6.8vw,6.6rem);line-height:1.05;text-wrap:balance}
+.portrait-wrap img {display:block; aspect-ratio:auto; height:auto; border-radius:3px}
+.portrait-wrap::before {border-radius:3px}
+h2 {text-wrap:balance}
+.journal-copy h2 {font-size:clamp(2.1rem,3.7vw,3.75rem);line-height:1.08}
+@media (min-width:1000px){.about{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}}
+@media (max-width:1120px){.nav-links{gap:14px}}
+@media (max-width:600px){.hero{padding:54px 20px}.hero h1{font-size:clamp(1.85rem,9vw,3.25rem)}.eyebrow{letter-spacing:.16em}.hero-copy{font-size:1rem}}
+section[id]{scroll-margin-top:86px}
+.folds,.about-copy,.framework{min-width:0}
+details{border-bottom:1px solid var(--line);text-align:left}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{display:flex;align-items:center;justify-content:space-between;gap:20px;cursor:pointer;list-style:none;padding:21px 0;font:500 clamp(1.4rem,2.4vw,2rem)/1.18 "Cormorant Garamond",Georgia,serif}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:300 1.55rem/1 Inter,sans-serif;color:#97763c;flex:none}
+details[open] summary::after{content:"−"}
+summary:hover,summary:focus-visible{color:#90682e}
+summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.answer{max-width:70ch;padding:0 24px 24px 0;line-height:1.8}
+.answer p+p{margin-top:1em}
+.framework details{border-color:#ffffff45}
+.framework details:first-child{border-top:none}
+.framework summary::after,.framework summary:hover,.framework summary:focus-visible{color:#ecd099}
+.framework p{color:#fff}
+.philosophy::before{pointer-events:none}
+.about-copy .pull-quote{margin-bottom:26px}
+.about-copy summary,.contact summary{font-size:1.5rem}
+.offerings,.testimonials,.contact,.about,.philosophy,.journal-preview{padding-block:clamp(52px,7vw,92px)}
+.section-heading{margin-bottom:30px}
+.meditation-band{min-height:420px;padding:56px 0}
+.meditation-content h2{font-size:clamp(2.4rem,5vw,4rem)}
+.hero{min-height:clamp(480px,76vh,800px)}
+.hero-copy{max-width:620px}
+.contact,.about{align-items:start}
+@media(max-width:980px){.philosophy-inner,.about,.contact{gap:32px}.portrait-wrap{max-width:440px;margin:auto}}
+.hero h1{font-size:clamp(2.35rem,6.1vw,6.2rem);line-height:1.06}
+.hero .eyebrow{line-height:1.65}
+@media(max-width:600px){.hero h1{font-size:clamp(2rem,9vw,3.25rem)}.hero .eyebrow{letter-spacing:.1em}.about-copy summary{font-size:1.35rem}}
+.offerings summary small{display:block;margin-top:.45rem;font:400 1rem/1.45 Georgia,serif;font-style:italic;color:#526769}
